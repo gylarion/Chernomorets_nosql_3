@@ -1,1 +1,1 @@
-# -Chernomorets_nosql_3
+# Chernomorets_nosql_3
