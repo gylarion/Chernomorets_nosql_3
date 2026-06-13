@@ -2,6 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
+*.pyc
+import/*.dat
+*.zip
+
 
 # C extensions
 *.so
